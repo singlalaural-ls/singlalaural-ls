@@ -10,10 +10,10 @@ React, Vite, Tailwind CSS, Node.js, Express, PHP, MySQL, Shopify, WordPress, Woo
 
 ### What I'm building
 
-- [Divica](https://srwebmakers.com/products/divica-digital-visiting-cards): digital visiting cards with QR sharing and analytics.
-- - [SR Invoice](https://srwebmakers.com/products/invoice-management-system): invoice and business management system.
- 
-  - ### Get in touch
- 
-  - [srwebmakers.com](https://srwebmakers.com) | [dev@srwebmakers.com](mailto:dev@srwebmakers.com)
-  - 
+[Divica](https://srwebmakers.com/products/divica-digital-visiting-cards): digital visiting cards with QR sharing and analytics.
+
+[SR Invoice](https://srwebmakers.com/products/invoice-management-system): invoice and business management system.
+
+### Get in touch
+
+[srwebmakers.com](https://srwebmakers.com) | [dev@srwebmakers.com](mailto:dev@srwebmakers.com)
