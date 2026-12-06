@@ -1,8 +1,8 @@
 ## Hi, I'm Laural Singla
 
-Senior Developer at [SR Web Makers](https://github.com/sr-web-makers), a web, app and e-commerce development company in Gurugram, India, and an AI developer.
+Senior Developer at [SR Web Makers](https://github.com/sr-web-makers), a software development company in Gurugram, India, and an AI developer.
 
-I build websites, online stores, business software and AI-powered tools for clients.
+I build websites, apps, online stores, business software and AI automation solutions for clients.
 
 ### What I work with
 
